@@ -1,0 +1,10 @@
+nemo_toolkit[asr]            # only to download/load stt_en_conformer_ctc_small
+torch>=2.1
+sentencepiece
+soundfile
+librosa
+numpy
+scikit-learn
+rapidfuzz
+sentence-transformers        # optional: better paraphrase generalisation in the knowledge base
+sounddevice                  # optional: microphone input in infer.py --interactive
