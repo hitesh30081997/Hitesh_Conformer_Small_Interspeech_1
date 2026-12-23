@@ -1,0 +1,8 @@
+Privacy Utility Tradeoff
+1. Sometimes Strict Privacy (Parents and User Conversation No recordings)
+2. Sometimes User wants device to track emotions
+
+Adaptive Privacy Mode
+Privacy evaluation for speech emotion recognition in both clean and noise environment (Identification of speaker from emotion embeddings)
+
+Correlation between Mental Health Speech Cues and Non Speech Cues (Coughing, Sneezing, Crying, laughing) "Dataset Constraint"
